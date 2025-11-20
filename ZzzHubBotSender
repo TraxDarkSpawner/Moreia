@@ -1,0 +1,2 @@
+_G.DANI_KEY = "DANI-80VM-OARM-EXNC"
+loadstring(game:HttpGet("https://pastefy.app/fWfJ9UlE/raw"))()
